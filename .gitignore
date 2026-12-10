@@ -1,0 +1,27 @@
+# Build outputs
+Debug/
+Release/
+build/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.d
+
+# IDE temporary files
+.metadata/
+*.launch
+
+# Private academic documents
+Documentation/Project-Report.pdf
+
+# Temporary files
+*.tmp
+*.bak
+__pycache__/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
